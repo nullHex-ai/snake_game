@@ -1,5 +1,3 @@
-#\`\`\`python
-
 import pygame
 import sys
 import random
@@ -467,5 +465,3 @@ while running:
 # --- Завершение программы ---
 pygame.quit()
 sys.exit()
-
-#\`\`\`
